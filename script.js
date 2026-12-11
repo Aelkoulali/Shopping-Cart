@@ -19,6 +19,7 @@ const products = [
       name: "Vanilla Cupcakes (6 Pack)",
       price: 12.99,
       category: "Cupcake",
+      image: "images/vanilla_Cupcakes.jpg",
     },
     {
       id: 2,
@@ -94,6 +95,9 @@ products.forEach(
         dessertCards.innerHTML+= 
         `
         <div class="dessert-card">
+        <div class="dessert-image">
+        <img src="images/${name.toLowerCase().replace(/\s/g, "_")}.jpg" alt="${name}">        
+        </div>
         <h2>${name}</h2>
         <p class="dessert-price">$${price}</p>
         <p class="product-category">${"Category: " }${category}</p>

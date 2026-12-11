@@ -96,7 +96,7 @@ products.forEach(
         `
         <div class="dessert-card">
         <div class="dessert-image">
-        <img src="images/${name.toLowerCase().replace(/\s/g, "_")}.jpg" alt="${name}">        
+        <img src="images/${name.replace(/\s+/g, "_")}.jpg" alt="${name}">        
         </div>
         <h2>${name}</h2>
         <p class="dessert-price">$${price}</p>
@@ -128,6 +128,9 @@ class ShoppingCart {
         currentProductCount > 1 ? currentProductCountSpan.textContent = `${currentProductCount}x`
         : productsContainer.innerHTML += 
         `<div class="product" id="dessert${id}">
+        <div class="product-image">
+        <img src="images/${name.replace(/\s+/g, "_")}.jpg" alt="${name}">
+        </div>
          <p><span class="product-count" id="product-count-for-id${id}"></span>${name}</p>
          <p>${price}</p>
          </div>

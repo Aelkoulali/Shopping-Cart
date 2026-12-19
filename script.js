@@ -75,6 +75,7 @@ const products = [
       name: "Butter Pecan Ice Cream",
       price: 2.99,
       category: "Ice Cream",
+      image: "images/Butter_Pecan_Ice_Cream.png"
     },
     {
       id: 10,

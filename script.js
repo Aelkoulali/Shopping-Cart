@@ -26,6 +26,7 @@ const products = [
       name: "French Macaron",
       price: 3.99,
       category: "Macaron",
+      image: "images/French_Macarons.jpg"
     },
     {
       id: 3,

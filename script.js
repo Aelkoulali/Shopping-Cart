@@ -16,7 +16,7 @@ let isCartShowing = false;
 const products = [
     {
       id: 1,
-      name: "Vanilla Cupcakes (6 Pack)",
+      name: "Vanilla Cupcakes",
       price: 12.99,
       category: "Cupcake", 
       image: "images/Vanilla_Cupcakes.jpg"     
@@ -42,7 +42,7 @@ const products = [
     },
     {
       id: 5,
-      name: "Chocolate Pretzels (4 Pack)",
+      name: "Chocolate Pretzels",
       price: 10.99,
       category: "Pretzel",
     },
@@ -54,7 +54,7 @@ const products = [
     },
     {
       id: 7,
-      name: "Chocolate Macarons (4 Pack)",
+      name: "Chocolate Macarons",
       price: 9.99,
       category: "Macaron",
     },
@@ -78,13 +78,13 @@ const products = [
     },
     {
       id: 11,
-      name: "Vanilla Macarons (5 Pack)",
+      name: "Vanilla Macarons",
       price: 11.99,
       category: "Macaron",
     },
     {
       id: 12,
-      name: "Lemon Cupcakes (4 Pack)",
+      name: "Lemon Cupcakes",
       price: 12.99,
       category: "Cupcake",
     },

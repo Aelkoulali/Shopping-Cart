@@ -19,7 +19,7 @@ const products = [
       name: "Vanilla Cupcakes (6 Pack)",
       price: 12.99,
       category: "Cupcake", 
-      image: "images/Vanilla_Cupcakes_(6_Pack).jpg"     
+      image: "images/Vanilla_Cupcakes.jpg"     
     },
     {
       id: 2,

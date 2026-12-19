@@ -144,9 +144,11 @@ class ShoppingCart {
         <div class="product-image">
         <img src="${image}" alt="${name}">
         </div>
+        <div>
          <p><span class="product-count" id="product-count-for-id${id}"></span>${name}</p>
-         <p>${price}</p>
+         <p>${price}</p>         
          </div>
+        </div>
         `;
     }
 

@@ -19,14 +19,14 @@ const products = [
       name: "Vanilla Cupcakes",
       price: 12.99,
       category: "Cupcake", 
-      image: "images/Vanilla_Cupcakes.jpg"     
+      image: "images/Vanilla_Cupcakes.png"     
     },
     {
       id: 2,
       name: "French Macaron",
       price: 3.99,
       category: "Macaron",
-      image: "images/French_Macarons.jpg"
+      image: "images/French_Macarons.png"
     },
     {
       id: 3,

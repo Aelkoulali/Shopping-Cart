@@ -18,7 +18,8 @@ const products = [
       id: 1,
       name: "Vanilla Cupcakes (6 Pack)",
       price: 12.99,
-      category: "Cupcake",      
+      category: "Cupcake", 
+      image: "images/Vanilla_Cupcakes_(6_Pack).jpg"     
     },
     {
       id: 2,
@@ -90,12 +91,11 @@ const products = [
 
 // Loop forEach () over products array
 products.forEach(
-    ({name, id, price, category}) => {
+    ({name, id, price, category, image}) => {
         dessertCards.innerHTML+= 
         `
-        <div class="dessert-card">
         <div class="dessert-image">
-        <img src="images/${name.replace(/\s+/g, "_")}.jpg" alt="${name}">        
+        <img src="${image}" alt="${name}">        
         </div>
         <h2>${name}</h2>
         <p class="dessert-price">$${price}</p>

@@ -34,10 +34,11 @@ h1 {
 }
 
 .dessert-image img,
-.product-image img {
+.product-image img
+ {
   width: 250px;
   height: 200px;
-  object-fit: cover;
+  object-fit: cover;  
 }
 
 .dessert-card {

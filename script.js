@@ -30,7 +30,7 @@ const products = [
     },
     {
       id: 3,
-      name: "Pumpkin Cupcake",
+      name: "Pumpkin Cupcakes",
       price: 3.99,
       category: "Cupcake",
       image: "images/Pumpkin_Cupcakes.png"

@@ -47,6 +47,7 @@ const products = [
       name: "Chocolate Pretzels",
       price: 10.99,
       category: "Pretzel",
+      image: "images/Chocolate_Pretzels.png"
     },
     {
       id: 6,

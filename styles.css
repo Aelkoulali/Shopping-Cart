@@ -33,6 +33,13 @@ h1 {
   align-items: center;
 }
 
+.dessert-image img,
+.product-image img {
+  width: 250px;
+  height: 150px;
+  object-fit: cover;
+}
+
 .dessert-card {
   background-color: var(--Electric-Blue);
   border: 1px solid var(--orange);

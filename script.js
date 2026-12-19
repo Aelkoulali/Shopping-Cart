@@ -82,6 +82,7 @@ const products = [
       name: "Rocky Road Ice Cream",
       price: 2.99,
       category: "Ice Cream",
+      image: "images/Rocky_Road_Ice_Cream.png"
     },
     {
       id: 11,

@@ -96,6 +96,7 @@ const products = [
       name: "Lemon Cupcakes",
       price: 12.99,
       category: "Cupcake",
+      image: "images/Lemon_Cupcakes.png"
     },
   ];
 

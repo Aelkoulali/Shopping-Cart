@@ -52,7 +52,7 @@ const products = [
     {
       id: 6,
       name: "Strawberry Ice Cream",
-      price: 2.99,
+      price: 5.99,
       category: "Ice Cream",
       image: "images/Strawberry_Ice_Cream.png"
     },

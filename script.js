@@ -87,7 +87,7 @@ const products = [
     {
       id: 11,
       name: "Vanilla Macarons",
-      price: 17.99,
+      price: 18.99,
       category: "Macaron",
       image: "images/Vanilla_Macarons.png"
     },
